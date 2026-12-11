@@ -1,6 +1,6 @@
 {
-  "name": "Scrim-s06is72",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0x7h",
+  "name": "Scrim-s06ivq3",
+  "description": "https://scrimba.com/fullstack-path-c0fullstack/~0xuj",
   "scripts": {
     "start": "vite",
     "dev": "vite",
@@ -10,6 +10,9 @@
   "dependencies": {
     "react": "19.0.0-rc-8b08e99e-20240713",
     "react-dom": "19.0.0-rc-8b08e99e-20240713",
+    "@anthropic-ai/sdk": "0.27.3",
+    "@huggingface/inference": "2.8.1",
+    "react-markdown": "9.0.1",
     "vite": "latest"
   },
   "devDependencies": {
